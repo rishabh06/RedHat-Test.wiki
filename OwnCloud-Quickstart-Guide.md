@@ -1,9 +1,5 @@
-This guide provides information on ownCloud installion, setting up the ownCloud server, and accessing your OwnCloud server through a OwnCloud client.
+This guide provides information on ownCloud installation, setting up the ownCloud server, and accessing your OwnCloud server through a OwnCloud client.
+The guide includes the following topics:
 
-## Installing the owncloud Server
+- [Installation Guide](https://github.com/rishabh06/RedHat-Test/wiki/Installation-Guide)
 
-You can install the OwnCloud server using the instructions given in the following topics. Click on the topic to view instructions on your desired method of installation. 
-
-- [Manual Installation](https://owncloud.com/download-server/#instructions-server)
-- [Installing With Docker](https://doc.owncloud.com/server/admin_manual/installation/docker/)
-- [Linux Package Manager](https://doc.owncloud.com/server/admin_manual/installation/linux_packetmanager_install.html)
