@@ -1,4 +1,5 @@
-- [OwnCloud Quickstart Guide]
-- Manual Installation
-- [Installing With Docker](https://doc.owncloud.com/server/admin_manual/installation/docker/)
-- [Linux Package Manager](https://doc.owncloud.com/server/admin_manual/installation/linux_packetmanager_install.html)
+- [OwnCloud Quickstart Guide](https://github.com/rishabh06/RedHat-Test/wiki/OwnCloud-Quickstart-Guide)
+- [Installation Guide]
+-   [Manual Installation](https://github.com/rishabh06/RedHat-Test/wiki/Manual-Installation)
+-   [Installing With Docker](https://doc.owncloud.com/server/admin_manual/installation/docker/)
+-   [Linux Package Manager](https://doc.owncloud.com/server/admin_manual/installation/linux_packetmanager_install.html)
