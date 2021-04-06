@@ -1,0 +1,4 @@
+- [OwnCloud Quickstart Guide]
+- Manual Installation
+- [Installing With Docker](https://doc.owncloud.com/server/admin_manual/installation/docker/)
+- [Linux Package Manager](https://doc.owncloud.com/server/admin_manual/installation/linux_packetmanager_install.html)
